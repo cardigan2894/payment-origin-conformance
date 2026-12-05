@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.publish/
+dist/*.tar.gz
+dist/*.pdf

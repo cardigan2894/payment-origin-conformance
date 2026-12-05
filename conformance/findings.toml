@@ -1,0 +1,331 @@
+# The conformance register: what a published requirement says, and what would refute the reading.
+
+# The publisher is named because the terms require the source to be stated, and a reading that hides its
+# source cannot be checked. What is absent is any named PARTY: no bank, no scheme, no payment, no person
+# is accused of anything, because none of them was read. An earlier draft of this comment claimed that no
+# institution was named anywhere, which was false the moment it sat beside a source id and a bis.org URL
+# -- the register's own defect class, in its own preamble.
+#
+# The unit of measurement is a CLAUSE and an ARTEFACT VERSION, because a company is not a measurement,
+# and a claim about a named party has to be read at source before it is made.
+#
+# `locator_quote` is required on EVERY finding, and it is the one field
+# that would have caught the worst defect this register has carried. Every clause above was cited from the
+# document's own table of contents, and five of the six were wrong about the page: the contents listed
+# Requirement #10 at 16 where the body prints it at 17, and the annex tables open one to two pages before
+# the row a finding actually cites. A page number taken from a contents list is a statement about the
+# document's organisation, not about its content -- the same error as citing a title instead of bytes.
+# So each finding now names a short verbatim string that must be findable on the page it cites, and
+# `tools/verify_locators.py` looks for it.
+
+# `population` is required on every finding that prints a figure, and it is not decoration. A number
+# whose denominator can change silently is how a reporting change becomes a market change; this
+# repository learned that on a published dataset where a 54.7% jump turned out to be the year three
+# series began. The rule is cheaper to obey than to relearn.
+
+[[source]]
+id = "cpmi-final"
+title = "Harmonised ISO 20022 data requirements for enhancing cross-border payments - Report to the G20"
+version = "October 2023"
+url = "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-final-report.pdf"
+terms = "declared-conditional"
+terms_note = "© Bank for International Settlements 2023. All rights reserved. Limited extracts may be reproduced or translated provided the source is stated. The extracts here are short and carry the source and page."
+sha256 = "ab4864893a59197e1f5c2d3ccf4a49ba89d378f7b2890391c82e35bddc3fb2e8"
+read_on = "2026-12-04"
+# A HASH PROVES IDENTITY, NOT AVAILABILITY. If the publisher withdraws or replaces this file, a reader holding
+# the hash knows what was read but cannot read it. So the retrieval is recorded, and a third-party copy is
+# named and verified: the mirror below was fetched, and its sha256 is the same string as `sha256` above,
+# which is what makes it the same bytes rather than the same title.
+# `retrieved` and `read_on` are both DATES, and deliberately no finer. A reader needs to know when the bytes
+# were seen and on what day the document was read; nobody needs to know the minute, and a minute-level UTC
+# stamp beside a local date reconstructs the author's working window. The precision a reader loses is the
+# precision an observer would have used. `retrieved` is UTC, `read_on` is local, and they differ by a day
+# for that reason alone.
+retrieved = "2026-12-05"
+http_status = "200"
+bytes = 2532898
+last_modified = "Thu, 29 Jan 2026 13:31:14 GMT"
+etag = '"26a622-64986deeca936"'
+mirror = "https://web.archive.org/web/20261205033120id_/https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-final-report.pdf"
+mirror_bytes = 2532898
+mirror_sha256_verified = "2026-12-05"
+availability = "mirrored"
+# The excerpts themselves are NOT redistributed here: the publisher's terms permit limited extracts with the
+# source stated, and each finding's `observed` field already carries its quotation with a page number. So the
+# evidence survives even if the source does not, and the source is not copied wholesale into this repository.
+
+# ---------------------------------------------------------------------------------------------------
+# The implementation layer. The CPMI requirements govern what a message MAY carry; these govern what two
+# live schemes DO carry, and they are the documents the report itself defers to when it calls a field
+# "payment use case-dependent". Each is archived and mirrored like any other source here: a citation
+# that expires when its publisher loses interest is not a citation.
+
+[[source]]
+id = "epc-sct-ig"
+title = "SEPA Credit Transfer Scheme - Inter-PSP Implementation Guidelines"
+version = "EPC115-06, 2025 Version 1.0, issued 28 November 2024, effective 5 October 2025"
+url = "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC115-06%20SCT%20Inter-PSP%20IG%202025%20V1.0.pdf"
+terms = "declared-conditional"
+terms_note = "© 2025 Copyright European Payments Council (EPC) AISBL: Reproduction for non-commercial purposes is authorised, with acknowledgement of the source. The extracts here are short, acknowledged by source and page, and this repository is not a commercial publication; the document itself is not redistributed."
+sha256 = "9f8b5a93c7374240a55c508f7f22ce494a450a116587f9ccf3ba363111b90f14"
+read_on = "2026-12-04"
+retrieved = "2026-12-05"
+http_status = "200"
+bytes = 4621945
+availability = "mirrored"
+mirror = "https://web.archive.org/web/20261205041813id_/https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC115-06%20SCT%20Inter-PSP%20IG%202025%20V1.0.pdf"
+mirror_bytes = 4621945
+mirror_sha256_verified = "2026-12-05"
+
+[[source]]
+id = "t2-udfs"
+title = "T2 User Detailed Functional Specifications R2026.NOV - Real-time Gross Settlement System (RTGS)"
+version = "T2 RTGS UDFS, version R2026.NOV, dated 11 September 2026"
+url = "https://www.ecb.europa.eu/paym/target/t2/prouse/shared/pdf/T2-User-Detailed-Functional-Specifications-R2026.NOV-Real-time-Gross-Settlement-System-RTGS.pdf"
+terms = "declared-conditional"
+terms_note = "All rights reserved. Reproduction for educational and non-commercial purposes is permitted provided that the source is acknowledged. The extracts here are short, acknowledged by source and page, and this repository is not a commercial publication; the document itself is not redistributed."
+sha256 = "355646e1c20b1dbffa59934e9386969cbdefe4a5620dfc986bac561673c9e879"
+read_on = "2026-12-04"
+retrieved = "2026-12-05"
+http_status = "200"
+bytes = 17725315
+availability = "mirrored"
+mirror = "https://web.archive.org/web/20261121012550id_/https://www.ecb.europa.eu/paym/target/t2/prouse/shared/pdf/T2-User-Detailed-Functional-Specifications-R2026.NOV-Real-time-Gross-Settlement-System-RTGS.pdf"
+mirror_bytes = 17725315
+mirror_sha256_verified = "2026-12-05"
+
+# The instant-payments twin of epc-sct-ig. Registered separately rather than folded into it, because a
+# register whose unit is "a clause and an artefact version" cannot average two documents into one entry --
+# and because the point of a second document is that it was read separately.
+[[source]]
+id = "epc-sctinst-ig"
+title = "SEPA Instant Credit Transfer Scheme - Inter-PSP Implementation Guidelines"
+version = "EPC122-16, 2025 Version 1.0, issued 28 November 2024, effective 5 October 2025"
+url = "https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC122-16%20SCT%20Inst%20Inter-PSP%20IG%202025%20V1.0.pdf"
+terms = "declared-conditional"
+terms_note = "© 2025 Copyright European Payments Council (EPC) AISBL: Reproduction for non-commercial purposes is authorised, with acknowledgement of the source. The extracts here are short, acknowledged by source and page, and this repository is not a commercial publication; the document itself is not redistributed."
+sha256 = "13e2df731abd9ba62d63c033d63db0df69f971b4031f5346d0c1756a776c19ad"
+read_on = "2026-12-04"
+retrieved = "2026-12-05"
+http_status = "200"
+bytes = 2782541
+availability = "mirrored"
+mirror = "https://web.archive.org/web/20261205042218id_/https://www.europeanpaymentscouncil.eu/sites/default/files/kb/file/2026-09/EPC122-16%20SCT%20Inst%20Inter-PSP%20IG%202025%20V1.0.pdf"
+mirror_bytes = 2782541
+mirror_sha256_verified = "2026-12-05"
+
+# The second jurisdiction. It is not an implementation specification: it is the publisher's own answers
+# about the message format, which is the furthest the United States high-value system goes in public about
+# this element. The usage guidelines it defers to sit behind a MyStandards login, so what is registered is
+# what a stranger can read, and the finding is written to that rather than to what a login would show.
+#
+# ITS TERMS ARE NOT THE TERMS OF THE OTHER FOUR. The site reserves reproduction in its own words, and the
+# reprinting page beside it authorises reprinting of Fed360 articles only, which a FAQ page is not. So this
+# source is DESCRIBED and never reproduced: `observed` below carries no quotation marks, and the arm that
+# refuses a quotation under terms that forbid one is what keeps that true.
+#
+# AND ITS BYTES ARE NOT STABLE. The page mints a cache token from the request time, so two fetches differ in
+# one line and nowhere else -- measured on four copies, below. The pinned bytes are therefore the archive
+# capture's, which are frozen and reproducible; see the comment beside `sha256`.
+[[source]]
+id = "fedwire-faq"
+title = "Fedwire Funds Service ISO 20022 Frequently Asked Questions - Format Frequently Asked Questions"
+version = "undated live page; read 2026-12-04"
+url = "https://www.frbservices.org/resources/financial-services/wires/fedwire-services-frequently-asked-questions/fedwire-service-iso-20022-faq/format-faq/"
+terms = "public-unlicensed"
+terms_note = "\u00a9 2026 Federal Reserve Banks. The site reserves reproduction in its own words: \"You may not reproduce, modify, publish, transmit, participate in the transfer or sale of, create derivative works from or in any way exploit any of the content, in whole or in part, of any copyrighted, trademarked, or proprietary information owned by Federal Reserve Banks except as expressly authorized by the Federal Reserve Banks.\" Its adjacent reprinting page authorises reprinting of Fed360 articles only, which this page is not. Read at https://www.frbservices.org/terms-of-use/ on 2026-12-05. So this page is described here and never reproduced, and no sentence of it appears inside quotation marks anywhere in this register."
+# THE PIN IS THE CAPTURE, NOT THE PUBLISHER'S LIVE BYTES -- measured, not assumed. The page mints a token
+# per request, so three live fetches in one session produced three digests (ae9005ea, d04ed41e, 62d89cfd).
+# A hash no reader can reproduce is not a pin, and this note tells a reader to fetch a document and confirm
+# one. So `sha256` is the archive capture's entity bytes, `mirror` is that capture, and a live fetch is
+# compared by CONTENT -- every line but the declared token. Measured: the capture and a live fetch are
+# identical once the token is zeroed, and were not identical as bytes.
+sha256 = "98537701f951a78e462e10d0a7ce1995145504ed2ec345a3844906a3be988131"
+read_on = "2026-12-04"
+retrieved = "2026-12-05"
+http_status = "200"
+bytes = 4130317
+volatile = "pageConfig.cacheBuster"
+volatile_note = "The publisher mints this token from the request time and serves the page with cache-control: no-store, so two fetches of the same page differ on that line. Measured four times on 2026-12-05 -- three live fetches and one anonymous Wayback capture, each 4,130,317 bytes -- and the token's digits were the only difference: zeroing them makes all four identical. The `sha256` above is the CAPTURE's bytes. It cannot be a live fetch's, because those differ on every request. `tools/verify_source.py --live` therefore compares the live page with this capture by content and names the token as the difference, rather than reporting a replacement that did not happen."
+mirror = "https://web.archive.org/web/20261205051506id_/https://www.frbservices.org/resources/financial-services/wires/fedwire-services-frequently-asked-questions/fedwire-service-iso-20022-faq/format-faq/"
+mirror_bytes = 4130317
+mirror_sha256_verified = "2026-12-05"
+availability = "mirrored"
+
+[[finding]]
+id = "C-01"
+question = "Does the requirement whose stated purpose is to identify all persons involved require the origin of the payment?"
+clause = "Requirement #10, p.17"
+locator_quote = "passport numbers"
+claim = "The solution the requirement states is to provide the name and a minimum of key postal address attributes, such as country and town name. It does not require the ultimate debtor, and no requirement in the report does."
+# The continuation is quoted because Requirement #9 -- the one about ENTITIES, printed on the page before --
+# opens its own Solution with almost the same sentence. Cut at "... structured message elements", this
+# finding's quotation is ALSO true of page 16, so a page check could not tell a right locator from a wrong
+# one; the words that discriminate are "passport numbers".
+observed = "Solution: 'Provide the name and a minimum of key postal address attributes, such as Country and Town Name, using the appropriate and explicit structured message elements ... Structured identifiers, eg passport numbers, date and place of birth, may supplement but not substitute for the minimum required name and postal address information.'"
+population = "the twelve numbered requirements set out in section 2.5 of the report"
+locator = "cpmi-final p.17"
+refuted_by = "a later revision, or a successor requirement, that names the origin inside the solution of the requirement about identifying persons"
+
+[[finding]]
+id = "C-02"
+question = "In the customer credit transfer, is the party who must pay required and the party the claim came from optional?"
+clause = "Table A3.1, pacs.008, pp.35-37"
+locator_quote = "Ultimate Debtor"
+claim = "The debtor and the debtor agent carry a minimum of one. The ultimate debtor and the initiating party carry a minimum of zero. The same table marks both origin elements as use-case dependent."
+observed = "Ultimate Debtor [0..1] and Initiating Party [0..1], against Debtor [1..1] and Debtor Agent [1..1]."
+population = "the element rows of Table A3.1, the customer credit transfer"
+locator = "cpmi-final p.36"
+refuted_by = "a version of the table in which the ultimate debtor carries a minimum of one, or in which the debtor carries a minimum of zero"
+
+[[finding]]
+id = "C-03"
+question = "In the message with no customer in it, is the origin merely optional or is it excluded?"
+clause = "Table A3.2, pacs.009, pp.38-39, footnote 5"
+locator_quote = "not really a party to the transaction"
+claim = "The ultimate debtor is not merely optional in the interbank message: its status is not to be included. The footnote gives the reason, which is that the figure named is not really a party to the transaction."
+observed = "Ultimate Debtor [0..1] with status N, and footnote 5: 'The use case for Ultimate Debtor and Ultimate Creditor in cross-border financial institution payments is unclear ... the Ultimate Debtor is not really a party to the transaction and may represent information that is more suitably included in the remittance information.'"
+population = "the element rows of Table A3.2, the financial institution credit transfer"
+locator = "cpmi-final p.39"
+refuted_by = "a version of the table in which the ultimate debtor carries a status other than N"
+
+[[finding]]
+id = "C-04"
+question = "Once an optional element is present, what is a party obliged to do with it?"
+clause = "Annex 2 explanatory note, p.24"
+locator_quote = "pass on the information unchanged"
+claim = "An optional element that has not been restricted may or may not be provided, but if provided every financial institution in the chain must be able to receive it and pass it on unchanged. Capture is optional and propagation is compulsory."
+observed = "'... may or may not be provided depending on the payment use case, but if provided all FIs involved in the processing of the payment must be able to receive and pass on the information unchanged along the end-to-end payment chain.'"
+population = "every element the data model leaves optional, across the thirteen message tables in Annex 3"
+locator = "cpmi-final p.24"
+refuted_by = "a version of the note that permits a party to drop or alter an element it received"
+
+[[finding]]
+id = "C-05"
+question = "Can the message whose purpose is to resolve a discrepancy carry a corrected value?"
+clause = "Table A3.5, camt.029, pp.47-49"
+locator_quote = "Correction Transaction"
+claim = "Every element in the resolution message that could carry a corrected value is marked not to be included: the correction transaction, the modification details, the resolution-related information and the supplementary data. The channel that could carry a repair is closed in the message built to carry a repair."
+observed = "Correction Transaction [0..1] N; Modification Details [0..1] N; Resolution-Related Information [0..1] N; Supplementary Data [0..*] N."
+population = "the element rows of Table A3.5, the resolution of an investigation"
+locator = "cpmi-final p.49"
+refuted_by = "a version of the table in which any of these four elements carries a status other than N, or a separate correction message the report includes and this reading missed"
+
+[[finding]]
+id = "C-06"
+question = "Can any of the above be enforced?"
+clause = "Section 1, p.4"
+locator_quote = "would not result in those payments being rejected"
+claim = "The requirements state of themselves that they are not regulatory requirements, and that non-conformance does not cause a payment to be rejected. This bounds every finding above to a decision and not to an operating rule."
+observed = "'... are not, and should not be, regarded as regulatory requirements to be enforced by regulatory authorities. Non-conformance with the requirements described in this report would not result in those payments being rejected.'"
+population = "the whole report, as a statement about its own status"
+locator = "cpmi-final p.4"
+refuted_by = "a binding instrument adopting these requirements, or a statement by a regulator that it will enforce them"
+
+[[finding]]
+id = "C-07"
+question = "In the euro area's credit transfer guidelines, is the origin of the payment required?"
+clause = "Section 2.1.1, table 2.44, p.24"
+locator_quote = "Name of the Originator Reference Party"
+claim = "Optional. The ultimate debtor carries a multiplicity of 0..1 in the FI-to-FI customer credit transfer, and the only SEPA rule attached to it renames it the Originator Reference Party and limits its name to 70 characters."
+observed = "'2.44 | 0..1 | Ultimate Debtor | XML Tag UltmtDbtr | Type PartyIdentification135' and, nested in the same row, 'SEPA Rulebook AT-P006 Name of the Originator Reference Party. SEPA Usage Rule(s): Name is limited to 70 characters in length.'"
+population = "the pacs.008 element table in the SEPA Credit Transfer Inter-PSP Implementation Guidelines, 2025 version 1.0, which is the document the euro area's credit transfer scheme points its participants at"
+locator = "epc-sct-ig p.24"
+refuted_by = "a row in which the ultimate debtor carries a multiplicity of 1..1, or a rule that requires it to be populated"
+
+[[finding]]
+id = "C-08"
+question = "What does the euro RTGS operator do with an ultimate debtor that arrives in a payment?"
+clause = "Section 5.3.4.3, p.713"
+locator_quote = "Ignored and forwarded"
+claim = "It forwards it and does not use it. The ultimate debtor is marked 'Ignored and forwarded', which is the same treatment the UDFS gives the initiating party and the third intermediary agent."
+observed = "'Ultimate Debtor (Block) /Document/FIToFICstmrCdtTrf/CdtTrfTxInf/UltmtDbtr — Ignored and forwarded. If a BIC is provided it is subject to BIC validation.'"
+population = "the customer credit transfer element table of the T2 RTGS UDFS, version R2026.NOV"
+locator = "t2-udfs p.713"
+refuted_by = "a later UDFS in which the ultimate debtor is validated, stored, or used in settlement rather than forwarded"
+
+[[finding]]
+id = "C-09"
+question = "How does the euro RTGS operator classify the ultimate debtor?"
+clause = "Part III, table 164, p.377"
+locator_quote = "Other mandatory message usages, but not used by RTGS"
+claim = "As a mandatory message usage that the system does not use. The ultimate debtor sits in a table under that heading, alongside the debtor, the debtor agent, the creditor and the creditor agent."
+observed = "A table headed 'Other mandatory message usages, but not used by RTGS', whose entries include 'Ultimate Debtor'."
+population = "table 164, 'Table of BICs and account identifiers', in the T2 RTGS UDFS, version R2026.NOV"
+locator = "t2-udfs p.377"
+refuted_by = "a UDFS in which the ultimate debtor is listed as used by RTGS, or in which the table heading is withdrawn"
+
+[[finding]]
+id = "C-10"
+question = "Does the interbank message in the euro RTGS carry an ultimate debtor at transaction level?"
+clause = "Section 5.3.4.4, p.748"
+locator_quote = "UndrlygCstmrCdtTrf/UltmtDbtr"
+claim = "No. The element does not appear at transaction level in the interbank credit transfer, and its only occurrence in that message is nested inside the wrapper's underlying customer credit transfer."
+observed = "'Ultimate Debtor Name /Document/FICdtTrf/CdtTrfTxInf/UndrlygCstmrCdtTrf/UltmtDbtr/Nm', which is a path two levels below the transaction rather than a field of it."
+population = "the interbank credit transfer element tables of the T2 RTGS UDFS, version R2026.NOV"
+locator = "t2-udfs p.748"
+refuted_by = "a transaction-level ultimate debtor row in the pacs.009 element table of a later UDFS"
+
+[[finding]]
+id = "C-11"
+question = "In the instant credit transfer guidelines, is the origin of the payment required?"
+clause = "Section 2.1.1, table 2.33, p.20"
+locator_quote = "Name of the Originator Reference Party"
+claim = "Optional, and identically treated: a multiplicity of 0..1, the same Originator Reference Party naming, and the same 70-character cap on its name. The instant scheme does not narrow the gap the credit transfer scheme leaves."
+observed = "'2.33 | 0..1 | Ultimate Debtor | XML Tag UltmtDbtr | Type PartyIdentification135' and, nested in the same row, 'SEPA Rulebook AT-P006 Name of the Originator Reference Party. SEPA Usage Rule(s): Name is limited to 70 characters in length.'"
+population = "the pacs.008 element table in the SEPA Instant Credit Transfer Inter-PSP Implementation Guidelines, 2025 version 1.0"
+locator = "epc-sctinst-ig p.20"
+refuted_by = "a row in which the ultimate debtor carries a multiplicity of 1..1, or a rule that requires it to be populated"
+
+# The second jurisdiction answers the same question and does not close the gap -- but the answer has a
+# different shape from the euro area's, and the difference is the finding. In Europe the element is optional
+# and the operator says it does not use it. In the United States it is the named destination for text a
+# sender already holds, and the page states what FORMAT the address inside it takes while asking nobody to
+# send it. It is cited by heading rather than by page because the source is a web page: that is the whole
+# reason `tools/verify_locators.py` learned a second citation form.
+[[finding]]
+id = "C-12"
+question = "In the United States high-value system, does the specification require the party a payment came from to be captured?"
+clause = "Format FAQ, ultimate debtor question 1 and the tag {6500} guidance table"
+locator_quote = "currently provided in a free-formatted field"
+claim = "The ultimate debtor is specified as the carrier for on-behalf-of information that used to travel in a free-formatted field, and the tag {6500} guidance table routes that information to it in the customer credit transfer only. The page states an address format for the element and nowhere states that anyone must populate it. So the element is a destination for text a sender already holds, not an obligation to establish who paid."
+observed = "The answer to the ultimate debtor question says the element should be used to carry payment on-behalf-of information currently provided in a free-formatted field, and illustrates it with a treasury hub that pays on behalf of its own branches; the tag {6500} guidance table maps on-behalf-of information to the ultimate debtor and for-further-credit-to information to the ultimate creditor, each pacs.008 only; a later answer tells a receiver of either element to pass the information on, which is propagation rather than capture; and the postal address answer applies the hybrid end-state format to these parties without stating that the element must be sent."
+population = "the format questions on the Fedwire Funds Service ISO 20022 FAQ page, which is the whole of what the Federal Reserve Banks publish publicly about this element; the usage guidelines the page defers to are behind a MyStandards login and were not read"
+locator = "fedwire-faq anchor:Ultimate Creditor and Ultimate Debtor Questions"
+refuted_by = "the Fedwire Funds Service usage guidelines for the value messages, read under a MyStandards login, stating that the ultimate debtor must be populated; or a revision of this page saying the element is required rather than available for information a sender already holds"
+
+[[limit]]
+id = "L-01"
+text = "Nothing here shows a single payment executed under these requirements. Every finding is a reading of a document, not of a payment."
+retired_by = "a payment trace or a scheme conformance report that shows what was carried"
+
+[[limit]]
+id = "L-02"
+text = "Nothing here distinguishes a permitted omission from a declined one in practice. A schema that permits a field to be empty does not show any implementation leaving it empty."
+retired_by = "an implementation read at source, or a published conformance suite's results"
+
+[[limit]]
+id = "L-03"
+text = "The report is dated October 2023 and sets its requirements for the end of 2027 over a transition from 2025. A later edition may differ, and this register is pinned to one hash rather than to the title."
+retired_by = "re-reading a later edition and adding its hash as a second source"
+
+# This limit used to exist only as an unnumbered paragraph in the note, which made it the one statement
+# about the record's own survival that no arm graded -- the most quietly droppable sentence in the file.
+# It is a `[[limit]]` now so that LIMIT-NOT-STATED covers it and a note that stops saying it is refused.
+[[limit]]
+id = "L-04"
+text = "The mirror is one snapshot taken by a third party. It can be taken down, and no hash makes it permanent. Availability is therefore the weakest layer of this record, and the reading is written so that it survives the loss of that layer: the quotations and page numbers travel in the note itself."
+retired_by = "a second snapshot on a different operator's infrastructure, fetched, verified against the same sha256, and named beside the first"
+
+# The two jurisdictions this reading does not have, and the honest shape of each absence. L-05 is a limit
+# of what the United States publishes; L-06 is a limit of what was read at all. Neither is a finding, and
+# neither may be quietly promoted into one.
+[[limit]]
+id = "L-05"
+text = "The United States source is the publisher's FAQ, not the element-level usage guidelines it defers to, and those guidelines sit behind a MyStandards login that was not entered. So nothing here states what the Fedwire Funds Service validates or rejects; it states what the publisher tells a stranger about the element, which is a weaker thing. The page is also not byte-stable, so its hash pins content rather than a file a reader can re-take unchanged."
+retired_by = "the element-level usage guidelines for the value messages, read under an account the publisher issues, with their own hash and their own citation"
+
+[[limit]]
+id = "L-06"
+text = "Nothing here reads the United Kingdom. The Bank of England publishes ISO 20022 material as consultation papers, a factsheet and change requests, not as element-level usage guidance, so CHAPS is out of scope rather than found conforming: the same question was not asked of it, and the absence of an answer is not an answer."
+retired_by = "a UK element-level usage specification, or a CHAPS conformance statement, read at source"
